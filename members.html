@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GROVE GANG — MEMBERS</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black;
+            color: white;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+
+             font-family: Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        /* ================= NAVBAR ================= */
+
+        nav {
+            height: 65px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 35px;
+
+            background: #020603;
+
+            border-bottom: 1px solid #123b20;
+
+            box-shadow:
+                0 1px 10px rgba(0, 255, 85, 0.12);
+
+            position: sticky;
+            top: 0;
+
+            z-index: 100;
+        }
+
+.nav-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+
+    filter:
+        drop-shadow(0 0 4px #00ff55)
+        drop-shadow(0 0 12px rgba(0, 255, 85, 0.7))
+        drop-shadow(0 0 25px rgba(0, 255, 85, 0.35));
+
+    animation: floating-logo 4s ease-in-out infinite;
+}
+
+@keyframes floating-logo {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+
+/* ================= NAV ICONS ================= */
+
+.members-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    margin-right: 6px;
+    filter: drop-shadow(0 0 4px #00ff55);
+}
+
+.discord-icon {
+    width: 40px;
+    height: 40px;
+
+    object-fit: contain;
+
+    margin-right: 5px;
+
+    flex-shrink: 0;
+
+    transition: 0.3s;
+}
+
+
+/* небольшой засвет Discord */
+
+.discord-icon {
+    filter:
+        drop-shadow(0 0 3px rgba(0, 255, 85, 0.35));
+}
+
+
+/* ================= NAV LINKS ================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 40px;
+}
+
+.members-icon,
+.discord-icon {
+    width: 40px;
+    height: 40px;
+
+    object-fit: contain;
+
+    margin-right: 5px;
+
+    flex-shrink: 0;
+}
+
+.discord-icon {
+    filter: drop-shadow(0 0 4px rgba(0, 255, 85, 0.45));
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+}
+
+
+.side-anime {
+    position: absolute;
+
+    right: 40px;
+    top: 1472px;
+
+    width: 250px;
+
+    z-index: 2;
+
+    filter: drop-shadow(0 0 10px rgba(0, 255, 85, 0.3));
+
+    animation: anime-float 5s ease-in-out infinite;
+}
+
+@keyframes anime-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.discord-icon {
+    filter: drop-shadow(0 0 4px rgba(0, 255, 85, 0.4));
+}
+
+nav a {
+    color: #6b9b79;
+
+    text-decoration: none;
+
+    padding: 9px 15px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ff55;
+
+    background: rgba(0, 255, 85, 0.07);
+
+    transform: scale(1.08);
+
+    text-shadow:
+        0 0 5px #00ff55,
+        0 0 12px #00ff55;
+}
+
+nav a.active {
+    color: #00ff55;
+
+    background: rgba(0, 255, 85, 0.1);
+
+    text-shadow:
+        0 0 5px #00ff55;
+}
+
+
+        nav a:hover {
+            color: #00ff55;
+
+            background: rgba(0, 255, 85, 0.07);
+
+            transform: scale(1.08);
+
+            text-shadow:
+                0 0 5px #00ff55,
+                0 0 12px #00ff55;
+        }
+
+
+        nav a.active {
+            color: #00ff55;
+
+            background: rgba(0, 255, 85, 0.1);
+
+            text-shadow:
+                0 0 5px #00ff55;
+        }
+
+
+        /* ================= TITLE ================= */
+
+        .page-title {
+            text-align: center;
+
+            margin-top: 60px;
+            margin-bottom: 20px;
+
+            color: #00ff55;
+
+            font-size: 40px;
+
+            letter-spacing: 4px;
+
+            text-shadow:
+                0 0 5px #00ff55,
+                0 0 15px #00ff55,
+                0 0 30px rgba(0, 255, 85, 0.4);
+        }
+
+
+        /* ================= SECTION ================= */
+
+        .section {
+            width: 90%;
+            max-width: 1100px;
+
+            margin: 45px auto 0;
+        }
+
+
+        .section-title {
+            text-align: center;
+
+            color: #00ff55;
+
+            font-size: 20px;
+
+            letter-spacing: 5px;
+
+            margin-bottom: 25px;
+
+            text-shadow:
+                0 0 5px #00ff55,
+                0 0 15px rgba(0, 255, 85, 0.5);
+        }
+
+
+        /* Линия */
+
+        .section-line {
+            width: 100%;
+            height: 1px;
+
+            background: #125b20;
+
+            margin: 0 auto 30px;
+
+            box-shadow:
+                0 0 8px rgba(0, 255, 85, 0.35);
+        }
+
+
+        /* ================= CARDS ================= */
+
+        .members {
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 200px));
+
+            justify-content: center;
+
+            gap: 45px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .card {
+            background: #020603;
+
+            width: 210px;
+
+            border: 1px solid #125b20;
+
+            border-radius: 20px;
+
+            padding: 12px;
+
+            text-align: center;
+
+            transition: 0.3s;
+
+            overflow: hidden;
+        }
+
+
+        .card:hover {
+            transform: translateY(-12px);
+
+            border-color: #00ff55;
+
+            box-shadow:
+                0 0 10px #00ff55,
+                0 0 25px rgba(0, 255, 85, 0.3);
+        }
+
+
+        /* ================= PLAYER IMAGE ================= */
+
+        .player-photo {
+            width: 100%;
+            height: 180px;
+
+            object-fit: cover;
+
+            border-radius: 12px;
+
+            display: block;
+
+            transition: 0.3s;
+        }
+
+
+        .card:hover .player-photo {
+            transform: scale(1.04);
+
+            box-shadow:
+                0 0 10px #00ff55,
+                0 0 20px rgba(0, 255, 85, 0.4);
+        }
+
+
+        /* ================= NAME ================= */
+
+        .card h2 {
+            color: #00ff55;
+
+            font-size: 21px;
+
+            margin: 12px 0 3px;
+
+            letter-spacing: 1px;
+
+            text-shadow:
+                0 0 5px #00ff55,
+                0 0 10px rgba(0, 255, 85, 0.5);
+        }
+
+
+        /* ================= RANK ================= */
+
+        .card h4 {
+            color: #6b9b79;
+
+            font-size: 11px;
+
+            margin: 0 0 15px;
+
+            letter-spacing: 2px;
+        }
+
+
+        /* ================= WEAPONS ================= */
+
+        .card h3 {
+            color: #6b9b79;
+
+            font-size: 9px;
+
+            margin: 0 0 5px;
+
+            letter-spacing: 2px;
+        }
+
+
+        .weapons {
+            display: flex;
+
+            justify-content: center;
+            align-items: center;
+
+            gap: 10px;
+
+            margin: 5px 0 15px;
+        }
+
+
+        .weapon {
+            width: 55px;
+            height: 45px;
+
+            object-fit: contain;
+
+            filter:
+                drop-shadow(0 0 4px #00ff55);
+
+            transition: 0.3s;
+        }
+
+
+        .weapon:hover {
+            transform: scale(1.15);
+
+            filter:
+                drop-shadow(0 0 5px #00ff55)
+                drop-shadow(0 0 12px #00ff55);
+        }
+
+
+        /* ================= JOIN DATE ================= */
+
+        .card p {
+            color: #6b9b79;
+
+            font-size: 10px;
+
+            letter-spacing: 2px;
+
+            margin: 0 0 5px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            margin-top: 80px;
+
+            padding: 25px;
+
+            text-align: center;
+
+            border-top: 1px solid #125b20;
+
+            color: #315b3b;
+
+            letter-spacing: 2px;
+
+            font-size: 12px;
+
+            background: #020603;
+
+            box-shadow:
+                0 -5px 25px rgba(0, 255, 85, 0.08);
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAV ================= -->
+
+<nav>
+
+    <img
+        class="nav-logo"
+        src="https://static.wikia.nocookie.net/sols/images/9/99/Gsf.png/revision/latest?cb=20240131184826"
+    >
+
+    <div class="nav-links">
+
+        <a href="index.html">
+            HOME
+        </a>
+
+        <a class="active" href="members.html">
+            <img
+                class="members-icon"
+                src="https://static.thenounproject.com/png/983470-200.png"
+            >
+            MEMBERS
+        </a>
+
+        <a
+            href="https://discord.gg/5CuxSqyVE"
+            target="_blank"
+        >
+            <img
+                class="discord-icon"
+                src="https://static.vecteezy.com/system/resources/previews/018/930/500/non_2x/discord-logo-discord-icon-transparent-free-png.png"
+            >
+            DISCORD
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- ================= PAGE TITLE ================= -->
+
+<h1 class="page-title">
+    GROVE GANG MEMBERS
+</h1>
+
+
+<!-- ================================================= -->
+<!-- ================= MANAGEMENT ==================== -->
+<!-- ================================================= -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        MANAGEMENT
+    </h2>
+
+    <div class="section-line"></div>
+
+
+    <div class="members">
+
+
+        <!-- DIMKA -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2022/11/244-1.png.webp"
+            >
+
+            <h2>DIMKA</h2>
+
+            <h4>OWNER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+        <!-- PUMBA -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2022/11/296-1.png.webp"
+            >
+
+            <h2>PUMBA</h2>
+
+            <h4>OWNER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+                <img
+                    class="weapon"
+                    src="https://gtwfilesie.grandtheftwiki.com/Sawn-offShotgun-GTASA.png"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+        <!-- PARIS -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2022/11/459-1.png.webp"
+            >
+
+            <h2>PARIS</h2>
+
+            <h4>OWNER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+        <!-- ROMAN -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2022/11/306-1.png.webp"
+            >
+
+            <h2>ROMAN</h2>
+
+            <h4>CO-OWNER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+                <img
+                    class="weapon"
+                    src="https://gtwfilesie.grandtheftwiki.com/Sawn-offShotgun-GTASA.png"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- ================= FULL MEMBERS ================== -->
+<!-- ================================================= -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        FULL MEMBERS
+    </h2>
+
+    <div class="section-line"></div>
+
+
+    <div class="members">
+
+
+        <!-- EMOBOY -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2025/09/421.png.webp"
+            >
+
+            <h2>EMOBOY</h2>
+
+            <h4>FULL-MEMBER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+                <img
+                    class="weapon"
+                    src="https://gtwfilesie.grandtheftwiki.com/Sawn-offShotgun-GTASA.png"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+        <!-- EGOR -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2025/09/421.png.webp"
+            >
+
+            <h2>EgorXzol</h2>
+
+            <h4>FULL-MEMBER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- ==================== MEMBERS ==================== -->
+<!-- ================================================= -->
+
+<section class="section">
+
+    <h2 class="section-title">
+        MEMBERS
+    </h2>
+
+    <div class="section-line"></div>
+
+
+    <div class="members">
+
+
+        <!-- REIWARHAMMER -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2025/09/421.png.webp"
+            >
+
+            <h2>REIWARHAMMER</h2>
+
+            <h4>MEMBER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+        <!-- BOSHA -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2022/11/474-1.png.webp"
+            >
+
+            <h2>Bosha</h2>
+
+            <h4>MEMBER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://static.wikia.nocookie.net/gtawiki/images/1/1b/DesertEagle-GTASA.png/revision/latest/scale-to-width-down/1200?cb=20240609060938"
+                >
+
+                <img
+                    class="weapon"
+                    src="https://gtwfilesie.grandtheftwiki.com/Sawn-offShotgun-GTASA.png"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+        <!-- KIMMY -->
+
+        <div class="card">
+
+            <img
+                class="player-photo"
+                src="https://arz-wiki.com/wp-content/uploads/2025/09/232.png.webp"
+            >
+
+            <h2>Kimmy</h2>
+
+            <h4>MEMBER</h4>
+
+            <h3>MAIN WEAPONS:</h3>
+
+            <div class="weapons">
+
+                <img
+                    class="weapon"
+                    src="https://gtwfilesie.grandtheftwiki.com/Sawn-offShotgun-GTASA.png"
+                >
+
+            </div>
+
+            <p>GANG MEMBER SINCE 2026</p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+    © 2026 GROVE STREET FAMILY GANG EST.
+</footer>
+
+
+
+<img
+    class="side-anime"
+    src="c.c.png"
+>
+
+</body>
+
+</html>
